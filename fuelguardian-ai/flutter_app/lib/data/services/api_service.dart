@@ -15,4 +15,12 @@ class ApiService {
     final response = await _dio.get('/control-tower/demo');
     return Map<String, dynamic>.from(response.data as Map);
   }
+
+  Future<Map<String, dynamic>> runSimulation({int minutesAhead = 240}) async {
+    final response = await _dio.get(
+      '/simulation/what-if',
+      queryParameters: {'minutes_ahead': minutesAhead},
+    );
+    return Map<String, dynamic>.from(response.data as Map);
+  }
 }
