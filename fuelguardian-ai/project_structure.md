@@ -1,0 +1,61 @@
+# Complete Project Structure
+
+fuelguardian-ai/
+- backend/
+  - app/
+    - api/v1/
+      - routes_health.py
+      - routes_control_tower.py
+      - routes_simulation.py
+    - agents/
+      - base.py
+      - signal_intelligence_agent.py
+      - inventory_guardian_agent.py
+      - dispatch_optimizer_agent.py
+      - critical_infrastructure_agent.py
+      - digital_twin_simulation_agent.py
+      - master_orchestrator_agent.py
+    - core/
+      - config.py
+    - schemas/
+      - domain.py
+      - requests.py
+    - services/
+      - demo_data.py
+      - optimizer.py
+      - llm_reasoner.py
+    - simulation/
+      - digital_twin.py
+    - main.py
+  - scripts/
+    - generate_demo_data.py
+  - requirements.txt
+  - .env.example
+- flutter_app/
+  - pubspec.yaml
+  - lib/
+    - main.dart
+    - app/fuelguardian_app.dart
+    - core/
+      - theme/app_theme.dart
+      - routing/app_router.dart
+      - widgets/kpi_card.dart
+    - data/
+      - models/risk_alert.dart
+      - services/api_service.dart
+      - services/mock_data_service.dart
+    - features/
+      - auth/login_screen.dart
+      - dashboard/dashboard_screen.dart
+      - live_map/live_map_screen.dart
+      - tankers/tanker_details_screen.dart
+      - alerts/alerts_center_screen.dart
+      - simulation_lab/simulation_lab_screen.dart
+      - analytics/analytics_screen.dart
+      - settings/settings_screen.dart
+- firestore_schema.md
+- api_endpoints.md
+- agent_orchestration_design.md
+- architecture_presentation.md
+- deployment_guide.md
+- README.md
