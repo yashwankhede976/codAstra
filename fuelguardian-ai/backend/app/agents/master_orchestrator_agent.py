@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-from dataclasses import asdict
 from datetime import datetime
 from uuid import uuid4
 
@@ -64,7 +63,7 @@ class MasterOrchestratorAgent:
             "critical": critical_out,
             "dispatch": dispatch_out,
             "simulation": twin_out,
-            "master_recommendation": asdict(top_action),
+            "master_recommendation": top_action.model_dump(),
             "decision_summary": narrative,
             "autonomous_actions_executed": payload.get("autonomous_execution", True),
             "timestamp": datetime.utcnow().isoformat(),

@@ -12,7 +12,7 @@ import '../../features/tankers/tanker_details_screen.dart';
 
 final appRouterProvider = Provider<GoRouter>((ref) {
   return GoRouter(
-    initialLocation: '/login',
+    initialLocation: '/dashboard',
     routes: [
       GoRoute(path: '/login', builder: (context, state) => const LoginScreen()),
       GoRoute(path: '/dashboard', builder: (context, state) => const DashboardScreen()),
